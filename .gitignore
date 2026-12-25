@@ -1,0 +1,43 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+npm-debug.log*
+*.tsbuildinfo
+
+# Local uploaded files & runtime artifacts
+var/
+backend/var/
+*.sqlite3
+
+# Large public datasets (keep README/download scripts only)
+datasets/public/raw/
+datasets/public/*.zip
+datasets/public/*.tar.gz
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

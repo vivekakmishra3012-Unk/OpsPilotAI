@@ -1,0 +1,29 @@
+[SYNTHETIC DEMO MANUAL — NOT AN OFFICIAL OEM DOCUMENT]
+Equipment Tag: M-102
+Equipment Name: Primary Conveyor Induction Motor
+Category: 3-Phase Induction Motor (15 kW, 1480 RPM)
+Drive-End Bearing: SKF 6310-2RS
+Non-Drive-End Bearing: SKF 6308-2RS
+
+1. Vibration Operating Limits (Radial RMS Velocity)
+- Normal Zone A/B: below 4.5 mm/s RMS
+- Warning Threshold (Zone C): 4.5 mm/s to 7.1 mm/s RMS — schedule inspection and spectrum check
+- Critical Alarm Threshold (Zone D): above 7.1 mm/s RMS — controlled shutdown recommended by authorized plant engineer
+
+2. Bearing Temperature Limits
+- Normal operating temperature: 45 C to 68 C
+- Warning threshold: 75 C
+- Critical shutdown advisory threshold: 85 C
+
+3. Lubrication Schedule
+- Bearing SKF 6310-2RS requires NLGI Grade 2 polyurea grease every 2,000 operating hours or 6 months, whichever comes first.
+- Over-greasing can elevate bearing temperature above 75 C.
+
+4. Safety Procedure (Mandatory Before Physical Inspection)
+- Always apply Lockout/Tagout (LOTO) at feeder breaker MCC-B04 and verify zero energy before opening coupling guards or motor terminal box.
+- Confirm bearing housing cools below 50 C before direct contact.
+- Required PPE: insulated gloves, safety glasses, steel-toe boots, hearing protection.
+
+5. Common Failure Indicators
+- Concurrent elevated radial vibration (>7.1 mm/s) and rising bearing temperature (>75 C) often indicate bearing race wear, misalignment, or lubrication breakdown.
+- Low-frequency vibration spikes at 1x RPM frequently indicate shaft imbalance or loose foundation bolts.

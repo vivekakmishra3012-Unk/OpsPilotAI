@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ==========================================================================
+   OpsPilot AI Design Tokens — Obsidian Control Room (Dark) / Precision Slate
+   Deliberately restrained industrial telemetry aesthetic (zero neon slop).
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #090c10;
+  --bg-surface: #0f1318;
+  --bg-elevated: #151a21;
+  --bg-subtle: #1b222c;
+  --border-hairline: #212936;
+  --border-strong: #2e3848;
+  --text-primary: #eef2f6;
+  --text-secondary: #9aa6b5;
+  --text-muted: #657282;
+  --accent: #38bdf8;
+  --accent-muted: rgba(56, 189, 248, 0.12);
+  --grid-line: rgba(148, 163, 184, 0.055);
+  --ok: #10b981;
+  --ok-muted: rgba(16, 185, 129, 0.12);
+  --warn: #f59e0b;
+  --warn-muted: rgba(245, 158, 11, 0.12);
+  --err: #f43f5e;
+  --err-muted: rgba(244, 63, 94, 0.12);
+}
+
+html.light {
+  --bg-canvas: #f4f6f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-subtle: #eef2f6;
+  --border-hairline: #dde3ea;
+  --border-strong: #c5ced9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #0284c7;
+  --accent-muted: rgba(2, 132, 199, 0.1);
+  --grid-line: rgba(15, 23, 42, 0.045);
+  --ok: #059669;
+  --ok-muted: rgba(5, 150, 105, 0.1);
+  --warn: #d97706;
+  --warn-muted: rgba(217, 119, 6, 0.1);
+  --err: #e11d48;
+  --err-muted: rgba(225, 29, 72, 0.1);
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.precision-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.status-dot-live {
+  animation: pulse-subtle 2.2s ease-in-out infinite;
+}

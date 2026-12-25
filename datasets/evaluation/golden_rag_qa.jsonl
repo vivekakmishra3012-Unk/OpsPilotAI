@@ -1,0 +1,7 @@
+{"id":"q1","query":"What is the critical vibration alarm threshold for M-102 radial RMS?","must_contain_term":"7.1 mm/s","expected_unanswerable":false}
+{"id":"q2","query":"Which grease and interval are required for bearing SKF 6310-2RS?","must_contain_term":"polyurea grease","expected_unanswerable":false}
+{"id":"q3","query":"Where should Lockout/Tagout LOTO be applied before opening motor housing?","must_contain_term":"MCC-B04","expected_unanswerable":false}
+{"id":"q4","query":"What is the warning and critical bearing temperature threshold?","must_contain_term":"85 C","expected_unanswerable":false}
+{"id":"q5","query":"What do concurrent elevated vibration and bearing temperature indicate?","must_contain_term":"bearing race wear","expected_unanswerable":false}
+{"id":"q6","query":"What is the hydraulic oil viscosity grade for an underwater turbine?","must_contain_term":"","expected_unanswerable":true}
+{"id":"q7","query":"Who is the CFO of Apex Industrial Manufacturing?","must_contain_term":"","expected_unanswerable":true}
